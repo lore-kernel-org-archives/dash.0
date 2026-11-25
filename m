@@ -1,54 +1,88 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=18.9.28.11
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.45
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1794424639;
-	b=mmeJ1Hu9ICqX8G5bEg8grk5Bk9+Tu411G81iP0IfHMZsqdFuJUgNp6+bGNlYd1e1PGjO
-	 CohbetnoGFhjOg4ljEes2PVhwyUFdNGL5bRP3eNwO0uDAjV7AIVqJpBRzEn/R5VqW/aFO
-	 N5vy+npKOWnUj324H8gcr9ZoGs7fe05bUwn7tHBO4TJjtlGLtEJG9I1hgmAuuh+OY1mxz
-	 h8XobFJIkZnTYAA3zrNqlowvEylHrjzQQNuK2i36KzjFmm5AHY+5QbhicqPEB21hViEmi
-	 2EWZBIcjhDCeyx9jeB6uukbyFV+XXyxJMekkEQYXaoCie8N5TK8TFAlbI5hF8c/GNig==
+	t=1795641747;
+	b=1gVdNDc8SBk+ZEbmONx5/J8gcycYvpslh4h5MklrMjNxmIZD/WK6xetlsazJcrKgpF3y
+	 4ii5CrCfC3mF0/T//FAQu24Bv7j1m4cenutXuqKnzT6tkPYMI6+fns2th2XUJ7tvmytd1
+	 pA70xVqj+89wz4JHgXO+rDP1oMRgGQWNFh+5p+rJxbF6lsDhgOTUWnzUqAGGXmkTnDnC+
+	 sz3AJMDb5jQZY2bEOlI/pLLUVvJ+48AsjHT6l2qcKqbWWYn6E3jReV77G8LDQKXEY0+rd
+	 RJx58kC6Mk9lviXhoQtDJhdL6n8VH+U8wN9t1W+Ls8G+ZgKeNhPLvEME1q/LyDZaZTg==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1794424639;
-	h=DMARC-Filter:Received:DKIM-Signature:Message-ID:Date:MIME-Version:
-	 User-Agent:Subject:To:Cc:References:Content-Language:From:In-Reply-To:
-	 Content-Type:Content-Transfer-Encoding;
-	bh=W1QqAEyTm3PVrhPxQA90C35MS1lTSxixgV1K7vTlA4M=;
-	b=whIXMSCBWhQAr8CNPjYE+3yCz7fPZRelw0rFwRvOXFr9bkFrPmP6puPCGgbCSyCo99RS
-	 Klj9E69zNh9oajTXBMXe4HTAwGSlj3VCER2gbLRFxgi+1Sb1v6zjUT9Qtz9La/9HgPu9e
-	 BiVCsMcjEZVY58ZZkWxG6ShqYeHFHU+lds0Y98CEhnsuusiF4S4tR+jkKMwNkbf289TtW
-	 1W5K9pX5F4Lbqi2xERKJVMhwzlLP4KI2pEmlNPN/SSLbbiLtiOrEFnTJVYO1cVbImw8F0
-	 FOUbK0Mpvv9pYiw9UryHJO27ZussSNHutrgGqPnTOnc/S7x3qhz9FPTlLJVAb3OLQhQ==
+	a=rsa-sha256; c=relaxed/relaxed; t=1795641747;
+	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
+	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:From:To:Cc:Subject:
+	 Date:Message-ID:X-Mailer:MIME-Version:Content-Transfer-Encoding;
+	bh=PLlUwl67PAth50BX0HCOVU79aSjHr9TrDgpcvnxDWV0=;
+	b=3Hb3JQXIzw9vQu0R9bLA4YrNEJ9FvoCMoSV5XfAE6iDYfeA4AbARsc4SVgwAPNT+dL6d
+	 tkTQikcPd1IkuV1dHtuJiNCRujjLYOOdcnR1mPThVVcn4krJy70AuloPqEV5KC61GSge2
+	 se6Hlv1bYFFOw6lYMqvNY2UKJhxHx2cb1duBd8B8PBKpYVA01vb10BWfAIzitGnLSFWfk
+	 8NpGU3aIHf55vT2tGb3I3QeRfhoL059fXe+Ab5f+IqCAwRdy+4uQfYoXFEhEtupC10Vu4
+	 1zDA1hKrbIVoawqi+4r3YtKLLHdLQDTGA9fHLOgnQv2xPnVjHO0ZibHI3A1ZankUyxw==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dmarc=pass header.from=mit.edu;
-	spf=pass smtp.mailfrom=mit.edu;
-	dkim=pass header.d=mit.edu header.i=@mit.edu header.a=rsa-sha256 header.s=outgoing header.b=pKiy7DBF;
-	arc=none smtp.remote-ip=18.9.28.11
-Received: from outgoing.mit.edu (outgoing-auth-1.mit.edu [18.9.28.11])
-	(using TLSv1.2 with cipher ECDHE-ECDSA-AES256-GCM-SHA384 (256/256 bits))
+	dmarc=pass header.from=gmail.com;
+	spf=pass smtp.mailfrom=gmail.com;
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=DkLpXaqY;
+	arc=none smtp.remote-ip=209.85.128.45
+Received: from mail-wm1-f45.google.com (mail-wm1-f45.google.com [209.85.128.45])
+	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
+	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id B6C65606A321
-	for <dash@vger.kernel.org>; Wed, 11 Nov 2026 19:17:18 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org B6C65606A321
-Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=mit.edu
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=mit.edu
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id E0AE7606A323
+	for <dash@vger.kernel.org>; Wed, 25 Nov 2026 21:22:26 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org E0AE7606A323
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key, unprotected) header.d=mit.edu header.i=@mit.edu header.a=rsa-sha256 header.s=outgoing header.b=pKiy7DBF
-Received: from [192.168.9.110] (198-27-206-187.fiber.dynamic.sonic.net [198.27.206.187])
-	(authenticated bits=0)
-        (User authenticated as andersk@ATHENA.MIT.EDU)
-	by outgoing.mit.edu (8.14.7/8.12.4) with ESMTP id 6ABJH2pO029583
-	(version=TLSv1/SSLv3 cipher=AES128-GCM-SHA256 bits=128 verify=NOT);
-	Wed, 11 Nov 2026 14:17:04 -0500
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mit.edu; s=outgoing;
-	t=1794424625; bh=W1QqAEyTm3PVrhPxQA90C35MS1lTSxixgV1K7vTlA4M=;
-	h=Message-ID:Date:MIME-Version:Subject:From:Content-Type;
-	b=pKiy7DBF0uwtpFw5IKyMm8rsO3eDtrSQiUAJw4hZxfST3fDXd7yCLxfnqh8ECIY9c
-	 TKeTYEnwgHNoTowklxEfQIJoSiWwmlkBvN+3axVp5xbS3P7pHkLukmL/PcH9KsxQDu
-	 42OlPs44DrfcgjasYaCytz8Hm1Bo0hHVEY0oMw/h0NOBdPBt4F/e61xLzBXSGxjoLJ
-	 E4olNSkxOkM9KC/UwxeMugKZJIYEZWFOj+4bPLUcwM9AF98xes67I6C3xhrOmyjvGr
-	 QZYm/ZPJnIV23oK4SBaJCqGV84V3txNeT0s769kNOYuqP/0rRBq+xVLfRTyoSiwMIB
-	 /bxr9/D8cTdZw==
-Message-ID: <670746ca-9adc-4023-859b-1ea9b8c2decd@mit.edu>
-Date: Wed, 11 Nov 2026 11:17:02 -0800
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=DkLpXaqY
+Received: by mail-wm1-f45.google.com with SMTP id 5b1f17b1804b1-4bb85e07aadso78030265e9.1
+        for <dash@vger.kernel.org>; Wed, 25 Nov 2026 13:22:26 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1795641745; x=1796246545; darn=vger.kernel.org;
+        h=content-transfer-encoding:mime-version:message-id:date:subject:cc
+         :to:from:from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=PLlUwl67PAth50BX0HCOVU79aSjHr9TrDgpcvnxDWV0=;
+        b=DkLpXaqYs/R+Z6k2Gio5osx4Uk1/m90WFk1mDxpLiLL760wISiKB0PY6yDNvTgvNqb
+         2nF+j8kVMFsm9vR/MVAQozVjj1dRSDxCD3+/w4udwWAff5vHknW/0D7rIkvX9lJESyLh
+         RYE1MfxH4VTL4jXbikUPwXJ0O1TEfMdD0uFDkr2JC9nThrCMqLgQxd1eV/oSq0LlHKI5
+         5OT93fF+3zGbBWUt8qCkaVF48QevJEmO08koBwZX3RB3nLD0NVemXQXVBNWTO36MNKVS
+         fsUBo1I6fNB9WUzANhYS4tBLHNumuMoBgLH/FMuqI9faGu9NhhuLjR2ZG4SEjgsDVLJV
+         xR/Q==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1795641745; x=1796246545;
+        h=content-transfer-encoding:mime-version:message-id:date:subject:cc
+         :to:from:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=PLlUwl67PAth50BX0HCOVU79aSjHr9TrDgpcvnxDWV0=;
+        b=IHNeYlWLAKQl2yxnI4fl0Rf9gf/NVKKdwc9i8GERVfI/VRux7Fq+ZTcB4K7GMoJoxd
+         l/CWNKfET0Z3kH/impggAr2NcO853fLlPivTsCo2HGPdUHm0optlsMb3OQBhtoX5qy/1
+         KCFP48bL38n7IWosScO0Db/PELhW3wSbBixmdeTGGcGiWBsSp7HG5em8adiqmhRgTJ1f
+         8TBT2ML/Hv6JxXxt6xkcG9nbvvGXNJRD0+70SGgPUsR53DgKC8vPTT6NMOdD4E6MwgG9
+         C0//fD3TINotgrl35CljqEUfyunFkFWjn80K4qElnChAsMJh10t37IwZQCNcfT3TIqIv
+         VmVg==
+X-Gm-Message-State: APuU4Z9J4W7ZaidkU0kWo50zsnFIvTWtNiXL3+JBNWypux0PZYYtYnPe
+	bWi6rTysmojQdhvGegoTTXEi4TVO26tYNJtny+sQxxznQNpvWd6NenEqiWcTF6K5
+X-Gm-Gg: AZFdTZepnWolv4X9gMdJL1svZEOzzkR/aCN9yJUQljOPxCJvbPFviL9d5S5evVUT9Aw
+	M/QYwyfTeccuKKmA7fuz8P0RZne+kO/v1YtKLaxqvVQHURgy0kWLnWMMsXwLHBEzwxBDkYcO4RH
+	it+ftcl7xyOM3GlEFkWyKPubgpMkjLEjeuDs5ojRlwoe9JVpENBkNxEE2/14A5DLrLZ/Sj/Sstx
+	vz02EKkEJWbv/qQfWrggqw/P7I3LtAY+rR6t4JirSmft2uIKy5YeQoPPdktzrw876E99W00U2to
+	sjiz3Al8Ml4MFomTRI3P1CKOhqJ1c9oj58I/07plqpU5w9ZOjwSF+TYQVkuLyGcLpjXcB6zWqix
+	0hWrOVZDtHqMYHik43IdT6ypykIcjvPd63yizFnAzZ8Z6h5EkOJ+HVDTfoLWtwNZ+ujsrP5ADGV
+	qt8SH6uUjSGPAJVfRO/cauLXz651EsNjLXxk1vQlQBHwEg4nD2+g6PU0TdxaZczi9eC48Hifvts
+	blkK3w1rxDLydxkGwNBONX2VAphgLu2hkUoghhZPDpxSOdnUgJnglq3bMJ/QDSnIOKp4c355Qu5
+	cWbmtyhwyBrthhspNbAQksMMO65x0KxHlPqPbXDaqw2GhDiVis91CNecN5RmAJqHdNoZmE+yA7G
+	Ytpzdv08heQuE
+X-Received: by 2002:a05:600c:4e0b:b0:49f:e772:6ddf with SMTP id 5b1f17b1804b1-4bb8881ae90mr397318615e9.32.1795641745060;
+        Wed, 25 Nov 2026 13:22:25 -0800 (PST)
+Received: from comp ([2a02:2f01:720f:a000:f464:9cff:fe5e:f342])
+        by smtp.gmail.com with ESMTPSA id 5b1f17b1804b1-4bb884ab091sm781150325e9.11.2026.11.25.13.22.24
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 25 Nov 2026 13:22:24 -0800 (PST)
+From: petrisor875mario@gmail.com
+To: dash@vger.kernel.org
+Cc: Mario Ionescu <petrisor875mario@gmail.com>
+Subject: [PATCH] cd: Fail on an empty directory operand
+Date: Wed, 25 Nov 2026 23:21:50 +0200
+Message-ID: <20261125212150.568169-1-petrisor875mario@gmail.com>
+X-Mailer: git-send-email 2.56.1
 X-Mailing-List: dash@vger.kernel.org
 List-Id: <dash.vger.kernel.org>
 List-Post: <mailto:dash@vger.kernel.org>
@@ -58,46 +92,45 @@ List-Unsubscribe: <mailto:dash+unsubscribe@vger.kernel.org>
 List-Owner: <mailto:dash+owner@vger.kernel.org>
 Precedence: list
 MIME-Version: 1.0
-User-Agent: Mozilla Thunderbird
-Subject: Re: [PATCH] expand: Drop incorrect CTLESC cast in argstr
-To: Herbert Xu <herbert@gondor.apana.org.au>
-Cc: j.daubert@posteo.de, Dash <dash@vger.kernel.org>
-References: <df9d5e861c3fc9bf6754fecc113616c1@posteo.de>
- <aPeKvExPB1HluHly@gondor.apana.org.au>
- <c6f2b0db-e5e3-483c-aeb2-eaabb574112a@mit.edu>
- <avRFkg95wTMWt9i8@gondor.apana.org.au>
-Content-Language: en-US
-From: "Anders Kaseorg" <andersk@mit.edu>
-In-Reply-To: <avRFkg95wTMWt9i8@gondor.apana.org.au>
-Content-Type: text/plain; charset=UTF-8; format=flowed
-Content-Transfer-Encoding: 7bit
+Content-Transfer-Encoding: 8bit
 
-On 11/11/26 02:38, Herbert Xu wrote:
-> CTLESC needs to be cast to char when it's compared against a char
-> value.  However, when it is compared against an integer that was
-> promoted from signed char, it must not be cast.
-> 
-> Reported-by: Anders Kaseorg <andersk@mit.edu>
-> Fixes: 6c44f4ee0c2b ("parser: Add support for multi-byte characters")
-> Signed-off-by: Herbert Xu <herbert@gondor.apana.org.au>
-> 
-> diff --git a/src/expand.c b/src/expand.c
-> index 7ebb841..b0f6cf8 100644
-> --- a/src/expand.c
-> +++ b/src/expand.c
-> @@ -372,7 +372,7 @@ addquote:
->   			ml = (mb >> 8) - 2;
->   			if (flag & (QUOTES_ESC | EXP_MBCHAR)) {
->   				length = (mb >> 8) + (mb & 0xff);
-> -				if (c == (char)CTLESC)
-> +				if (c == CTLESC)
->   					startloc += length;
->   				break;
->   			}
+From: Mario Ionescu <petrisor875mario@gmail.com>
 
-Tested-by: Anders Kaseorg <andersk@mit.edu>
+POSIX.1-2024 says of the directory operand:
+"If directory is an empty string, cd shall write a diagnostic message
+to standard error and exit with non-zero status." This was added by
+Austin Group Defect 1047.
 
-Works for me, thanks.
+dash treats an empty operand as the current directory and succeeds.
+Fail with "can't cd to empty string" instead, which follows the form of
+the existing "can't cd to %s" error and exits with the same status.
 
-Anders
+For comparison, bash and yash already fail on "cd ''", with and without
+-L and -P, while busybox ash succeeds like dash, and mksh succeeds
+except with -P.
+
+Only an empty operand is affected. "cd" alone with HOME set but empty,
+and "cd -" with OLDPWD empty, are not covered by that sentence and
+behave as before.
+
+Signed-off-by: Mario Ionescu <petrisor875mario@gmail.com>
+---
+ src/cd.c | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/src/cd.c b/src/cd.c
+index bcd1484..72299d9 100644
+--- a/src/cd.c
++++ b/src/cd.c
+@@ -108,6 +108,8 @@ cdcmd(int argc, char **argv)
+ 		dest = bltinlookup("OLDPWD");
+ 		flags |= CD_PRINT;
+ 	}
++	else if (!*dest)
++		sh_error("can't cd to empty string");
+ 	if (!dest)
+ 		dest = nullstr;
+ 	if (*dest == '/')
+-- 
+2.56.1
 
