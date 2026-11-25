@@ -1,88 +1,88 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.45
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.182
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1795641747;
-	b=1gVdNDc8SBk+ZEbmONx5/J8gcycYvpslh4h5MklrMjNxmIZD/WK6xetlsazJcrKgpF3y
-	 4ii5CrCfC3mF0/T//FAQu24Bv7j1m4cenutXuqKnzT6tkPYMI6+fns2th2XUJ7tvmytd1
-	 pA70xVqj+89wz4JHgXO+rDP1oMRgGQWNFh+5p+rJxbF6lsDhgOTUWnzUqAGGXmkTnDnC+
-	 sz3AJMDb5jQZY2bEOlI/pLLUVvJ+48AsjHT6l2qcKqbWWYn6E3jReV77G8LDQKXEY0+rd
-	 RJx58kC6Mk9lviXhoQtDJhdL6n8VH+U8wN9t1W+Ls8G+ZgKeNhPLvEME1q/LyDZaZTg==
+	t=1795644574;
+	b=QpUfc09gxxWxWt5KtyU/BO2ieZtg9aFG9nOp5wyYiYkdKh3U0Hr19dfMBGJ0o8d3njqQ
+	 9TUXARpOrx9gc+HJc7kjmMKL0YuQIyaQXUKgROX4seKXNY+su34oxXA4dDhadwhvY+cMd
+	 BQEzYIXAI89qkW+AvQEHBvNnoKuei0LI2b2duM0hAqRs9ErA+DE6BCuaJs6+uXI+vdMnt
+	 2mkv1yccG2Ed41dJB/p32MTvY4UwDlZu2epZNLoxahgWiwAR/zV1ORSNF4hdnWuOg8AdR
+	 ejfC8WAO8Bv6zLHMClyHPlqbixCODI6bNTh5DICkdruApEMhoQS9+gLSjNTE9p1dcvg==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1795641747;
+	a=rsa-sha256; c=relaxed/relaxed; t=1795644574;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:From:To:Cc:Subject:
 	 Date:Message-ID:X-Mailer:MIME-Version:Content-Transfer-Encoding;
-	bh=PLlUwl67PAth50BX0HCOVU79aSjHr9TrDgpcvnxDWV0=;
-	b=3Hb3JQXIzw9vQu0R9bLA4YrNEJ9FvoCMoSV5XfAE6iDYfeA4AbARsc4SVgwAPNT+dL6d
-	 tkTQikcPd1IkuV1dHtuJiNCRujjLYOOdcnR1mPThVVcn4krJy70AuloPqEV5KC61GSge2
-	 se6Hlv1bYFFOw6lYMqvNY2UKJhxHx2cb1duBd8B8PBKpYVA01vb10BWfAIzitGnLSFWfk
-	 8NpGU3aIHf55vT2tGb3I3QeRfhoL059fXe+Ab5f+IqCAwRdy+4uQfYoXFEhEtupC10Vu4
-	 1zDA1hKrbIVoawqi+4r3YtKLLHdLQDTGA9fHLOgnQv2xPnVjHO0ZibHI3A1ZankUyxw==
+	bh=x5wPY4mvr7Z8+sAcCHyMaglQuqv7id6DCYoyZZvgLxE=;
+	b=kgvkfmWsgPbQcI7+Ily1sSCQejQyEs2xfWzbs8OeGVl2ON+UXHufpUqkSgWmIAvUMFTX
+	 wsZxPdM4KQTVYz/hXhlEH1R6iubBbJweUBKYQ+4NhDINTkFy7OzazVBHnmg61rb5rXKsB
+	 y9iAPpmZtAGKqhwREhWnIOy/pwMKLaj8UAxdrZwN83Z+gS0kO/og3z18o0Oov9NkrEB4/
+	 eHUekMLhpxNnx4dt8qSItcTVDaJyG903EF3AEs2MBKUpo1VpHuXlkg1RR7BAevyYvZL/1
+	 nz1fFAKziURC7aC6HFc9GsIzWXv04tBrwF7xrPy5q6e1Qo1mC58l/XoL8vO40cSGATg==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=DkLpXaqY;
-	arc=none smtp.remote-ip=209.85.128.45
-Received: from mail-wm1-f45.google.com (mail-wm1-f45.google.com [209.85.128.45])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=MKrLvqBW;
+	arc=none smtp.remote-ip=209.85.128.182
+Received: from mail-yw1-f182.google.com (mail-yw1-f182.google.com [209.85.128.182])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id E0AE7606A323
-	for <dash@vger.kernel.org>; Wed, 25 Nov 2026 21:22:26 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org E0AE7606A323
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id C87FC606A31E
+	for <dash@vger.kernel.org>; Wed, 25 Nov 2026 22:09:33 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org C87FC606A31E
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=DkLpXaqY
-Received: by mail-wm1-f45.google.com with SMTP id 5b1f17b1804b1-4bb85e07aadso78030265e9.1
-        for <dash@vger.kernel.org>; Wed, 25 Nov 2026 13:22:26 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=MKrLvqBW
+Received: by mail-yw1-f182.google.com with SMTP id 00721157ae682-8b51871c5c4so46638607b3.1
+        for <dash@vger.kernel.org>; Wed, 25 Nov 2026 14:09:33 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1795641745; x=1796246545; darn=vger.kernel.org;
+        d=gmail.com; s=20260707; t=1795644573; x=1796249373; darn=vger.kernel.org;
         h=content-transfer-encoding:mime-version:message-id:date:subject:cc
          :to:from:from:to:cc:subject:date:message-id:reply-to:content-type;
-        bh=PLlUwl67PAth50BX0HCOVU79aSjHr9TrDgpcvnxDWV0=;
-        b=DkLpXaqYs/R+Z6k2Gio5osx4Uk1/m90WFk1mDxpLiLL760wISiKB0PY6yDNvTgvNqb
-         2nF+j8kVMFsm9vR/MVAQozVjj1dRSDxCD3+/w4udwWAff5vHknW/0D7rIkvX9lJESyLh
-         RYE1MfxH4VTL4jXbikUPwXJ0O1TEfMdD0uFDkr2JC9nThrCMqLgQxd1eV/oSq0LlHKI5
-         5OT93fF+3zGbBWUt8qCkaVF48QevJEmO08koBwZX3RB3nLD0NVemXQXVBNWTO36MNKVS
-         fsUBo1I6fNB9WUzANhYS4tBLHNumuMoBgLH/FMuqI9faGu9NhhuLjR2ZG4SEjgsDVLJV
-         xR/Q==
+        bh=x5wPY4mvr7Z8+sAcCHyMaglQuqv7id6DCYoyZZvgLxE=;
+        b=MKrLvqBWnrrshKFtXd/7jsx6vp+P3UtKwwWYW7hMuG7+a9lNbufqf+cmLYN/hAyZFw
+         nI7mua3Ji6xEapM18ZoOnbdXFmZ1Ra8daUG/kolW6/E6+x3Re18siVUSxDf9PChPjQU9
+         FRPBB4L6xuCriT8HzygGTPHx4wjtiNJHSiYLHcHDIeAteMMoEwRTJcsOLSOoLDlclsaB
+         4sqGzzLzdKaP4doNmx0VYEHB9XcFZ1YeGhMSz4Ano49Nh9PNILIIubthSSEe6BamCila
+         vPFZmgj7wJxefM9BrgkDMxoIKjaPG4rTS61U9SY63hAbd3tmO5s8kP6zuv1dbUSIlTmA
+         WybQ==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1795641745; x=1796246545;
+        d=1e100.net; s=20260707; t=1795644573; x=1796249373;
         h=content-transfer-encoding:mime-version:message-id:date:subject:cc
          :to:from:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=PLlUwl67PAth50BX0HCOVU79aSjHr9TrDgpcvnxDWV0=;
-        b=IHNeYlWLAKQl2yxnI4fl0Rf9gf/NVKKdwc9i8GERVfI/VRux7Fq+ZTcB4K7GMoJoxd
-         l/CWNKfET0Z3kH/impggAr2NcO853fLlPivTsCo2HGPdUHm0optlsMb3OQBhtoX5qy/1
-         KCFP48bL38n7IWosScO0Db/PELhW3wSbBixmdeTGGcGiWBsSp7HG5em8adiqmhRgTJ1f
-         8TBT2ML/Hv6JxXxt6xkcG9nbvvGXNJRD0+70SGgPUsR53DgKC8vPTT6NMOdD4E6MwgG9
-         C0//fD3TINotgrl35CljqEUfyunFkFWjn80K4qElnChAsMJh10t37IwZQCNcfT3TIqIv
-         VmVg==
-X-Gm-Message-State: APuU4Z9J4W7ZaidkU0kWo50zsnFIvTWtNiXL3+JBNWypux0PZYYtYnPe
-	bWi6rTysmojQdhvGegoTTXEi4TVO26tYNJtny+sQxxznQNpvWd6NenEqiWcTF6K5
-X-Gm-Gg: AZFdTZepnWolv4X9gMdJL1svZEOzzkR/aCN9yJUQljOPxCJvbPFviL9d5S5evVUT9Aw
-	M/QYwyfTeccuKKmA7fuz8P0RZne+kO/v1YtKLaxqvVQHURgy0kWLnWMMsXwLHBEzwxBDkYcO4RH
-	it+ftcl7xyOM3GlEFkWyKPubgpMkjLEjeuDs5ojRlwoe9JVpENBkNxEE2/14A5DLrLZ/Sj/Sstx
-	vz02EKkEJWbv/qQfWrggqw/P7I3LtAY+rR6t4JirSmft2uIKy5YeQoPPdktzrw876E99W00U2to
-	sjiz3Al8Ml4MFomTRI3P1CKOhqJ1c9oj58I/07plqpU5w9ZOjwSF+TYQVkuLyGcLpjXcB6zWqix
-	0hWrOVZDtHqMYHik43IdT6ypykIcjvPd63yizFnAzZ8Z6h5EkOJ+HVDTfoLWtwNZ+ujsrP5ADGV
-	qt8SH6uUjSGPAJVfRO/cauLXz651EsNjLXxk1vQlQBHwEg4nD2+g6PU0TdxaZczi9eC48Hifvts
-	blkK3w1rxDLydxkGwNBONX2VAphgLu2hkUoghhZPDpxSOdnUgJnglq3bMJ/QDSnIOKp4c355Qu5
-	cWbmtyhwyBrthhspNbAQksMMO65x0KxHlPqPbXDaqw2GhDiVis91CNecN5RmAJqHdNoZmE+yA7G
-	Ytpzdv08heQuE
-X-Received: by 2002:a05:600c:4e0b:b0:49f:e772:6ddf with SMTP id 5b1f17b1804b1-4bb8881ae90mr397318615e9.32.1795641745060;
-        Wed, 25 Nov 2026 13:22:25 -0800 (PST)
-Received: from comp ([2a02:2f01:720f:a000:f464:9cff:fe5e:f342])
-        by smtp.gmail.com with ESMTPSA id 5b1f17b1804b1-4bb884ab091sm781150325e9.11.2026.11.25.13.22.24
+        bh=x5wPY4mvr7Z8+sAcCHyMaglQuqv7id6DCYoyZZvgLxE=;
+        b=Y3wndtegiKHAjYUm7fjpk9a0x6xHe/8+/dGIBHqFDYhh3z9phvAqJkqPciF+zYo3bt
+         Sx0i18c+UjKuLbKm7WJTCFIrG7L8SByb2RLIQw7rtygQp5SmkfQyf8m7nxN5o8hJYVud
+         5ppSbppnI3PYywF0d2M+NLcIhGtQTuuskYzXWWCjNt9rnrF3/V310h00p7iL+Ub9oS9w
+         44+veFHWL9o0wCy5j8L8ijF788KQBIjigjF5J2/6tN5qQJ/7IlAyq/ZcVMvKIt1+XOlf
+         Tbgrghb27sDsXi37NsyodxzTcAnP2TWOICR/xFzrN+l6TCA4fPUQ3mNx0IkelIhUNliM
+         Yk1Q==
+X-Gm-Message-State: APuU4Z/164NsC6+dSZ6sfmUicXMU5zH0NiHk+ek8+B0ThaTMkCqjMtic
+	vA5YYoavwAXStMNwS4WTS9A8ZNEYayc0PPcBoLXUsQP5no9g4xrGnN16q50bNfE=
+X-Gm-Gg: AZFdTZfZVkiOpOaGetXqY+bacYKT9WJNoRmR3JyaVa6qb7CB2pOF7CjXgksgy1d8Hq6
+	RnGWRV46ES5bNxqNk71o0t9JRPWAwNDZmD++cEzoz/qMkkhjf8GKJCuz3vKFfddSB9L6YO5djAT
+	UkG/hqK8QSDObHtwc+JljFar9SOp9UrFRgo/EyjA1LQovKZ4hC77y2ViSC5nqy0bYiIXwaRfASl
+	lPyCRG6x11/Et5hQGQnP4QpzkCwPYbrcwC/+SQmYmEITXCU5BTGHG8erPKE6HVUwwvnzZyCqIzd
+	Vh8pWj/Tv4FdLeE94l3mZBYzmO1BOBiA3cl+lBSnNTUHtLjIdEWptdYdWprkZcaVz2g4xIv8MP7
+	aFA/i1TBLlJNy36we/EWch6xG0CWJUY0NCv90B2cNWTmAKCJl22GfeRrVnTJPcm5D6C4WCm+tUO
+	cNF9L89MJpdfsO+udYuX8s5z6QDOf2kRXnVSKxeWAHvCCXOGJ/zYrrI6B6a/n0pKAWM+bcOAdvc
+	WXJ7OiFO17xmQshNHG2ufFnKcs5APqrBTphpd72SUryyWxEytJA/RyWpWh8fA4PsX1dRjQUpdUS
+	5DgLERL6TDaUxw==
+X-Received: by 2002:a05:690c:e3cd:b0:8b3:b779:fb2c with SMTP id 00721157ae682-8b518f44b5bmr71284547b3.29.1795644572653;
+        Wed, 25 Nov 2026 14:09:32 -0800 (PST)
+Received: from 3511.attlocal.net ([2600:1702:7a3e:17b0::c])
+        by smtp.gmail.com with ESMTPSA id 00721157ae682-8b5202bef08sm78945257b3.20.2026.11.25.14.09.32
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Wed, 25 Nov 2026 13:22:24 -0800 (PST)
-From: petrisor875mario@gmail.com
-To: dash@vger.kernel.org
-Cc: Mario Ionescu <petrisor875mario@gmail.com>
-Subject: [PATCH] cd: Fail on an empty directory operand
-Date: Wed, 25 Nov 2026 23:21:50 +0200
-Message-ID: <20261125212150.568169-1-petrisor875mario@gmail.com>
-X-Mailer: git-send-email 2.56.1
+        Wed, 25 Nov 2026 14:09:32 -0800 (PST)
+From: Arav Verma <svav2021@gmail.com>
+To: herbert@gondor.apana.org.au
+Cc: dash@vger.kernel.org,
+	Arav Verma <svav2021@gmail.com>
+Subject: [PATCH 1/2] case: Implement fallthrough (;&) operator
+Date: Wed, 25 Nov 2026 16:09:30 -0600
+Message-ID: <20261125220931.849457-1-svav2021@gmail.com>
+X-Mailer: git-send-email 2.47.3
 X-Mailing-List: dash@vger.kernel.org
 List-Id: <dash.vger.kernel.org>
 List-Post: <mailto:dash@vger.kernel.org>
@@ -94,43 +94,112 @@ Precedence: list
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
 
-From: Mario Ionescu <petrisor875mario@gmail.com>
+Add support for the fallthrough operator, as specified
+in POSIX.1-2024, (defect 449). The ;& operator allows
+execution to continue to the next case pattern without
+re-evaluating the switch expression
 
-POSIX.1-2024 says of the directory operand:
-"If directory is an empty string, cd shall write a diagnostic message
-to standard error and exit with non-zero status." This was added by
-Austin Group Defect 1047.
+A new node type, NCLISTFT, marks a case that falls through.
+EV_EXIT is cleared for every body except the last one.
 
-dash treats an empty operand as the current directory and succeeds.
-Fail with "can't cd to empty string" instead, which follows the form of
-the existing "can't cd to %s" error and exits with the same status.
-
-For comparison, bash and yash already fail on "cd ''", with and without
--L and -P, while busybox ash succeeds like dash, and mksh succeeds
-except with -P.
-
-Only an empty operand is affected. "cd" alone with HOME set but empty,
-and "cd -" with OLDPWD empty, are not covered by that sentence and
-behave as before.
-
-Signed-off-by: Mario Ionescu <petrisor875mario@gmail.com>
+Signed-off-by: Arav Verma <svav2021@gmail.com>
 ---
- src/cd.c | 2 ++
- 1 file changed, 2 insertions(+)
+ src/eval.c    |  9 +++++++++
+ src/jobs.c    |  2 +-
+ src/mktokens  |  1 +
+ src/nodetypes |  1 +
+ src/parser.c  | 12 ++++++++----
+ 5 files changed, 20 insertions(+), 5 deletions(-)
 
-diff --git a/src/cd.c b/src/cd.c
-index bcd1484..72299d9 100644
---- a/src/cd.c
-+++ b/src/cd.c
-@@ -108,6 +108,8 @@ cdcmd(int argc, char **argv)
- 		dest = bltinlookup("OLDPWD");
- 		flags |= CD_PRINT;
- 	}
-+	else if (!*dest)
-+		sh_error("can't cd to empty string");
- 	if (!dest)
- 		dest = nullstr;
- 	if (*dest == '/')
+diff --git a/src/eval.c b/src/eval.c
+index 0f2a7ba..5b44030 100644
+--- a/src/eval.c
++++ b/src/eval.c
+@@ -462,6 +462,15 @@ evalcase(union node *n, int flags)
+ 	for (cp = n->ncase.cases ; cp && evalskip == 0 ; cp = cp->nclist.next) {
+ 		for (patp = cp->nclist.pattern ; patp ; patp = patp->narg.next) {
+ 			if (casematch(patp, arglist.list->text)) {
++				while (cp->type == NCLISTFT && cp->nclist.next) {
++					if (cp->nclist.body)
++						status = evaltree(
++							cp->nclist.body,
++							flags & ~EV_EXIT);
++					if (evalskip)
++						goto out;
++					cp = cp->nclist.next;
++				}
+ 				/* Ensure body is non-empty as otherwise
+ 				 * EV_EXIT may prevent us from setting the
+ 				 * exit status.
+diff --git a/src/jobs.c b/src/jobs.c
+index 914b383..6c85461 100644
+--- a/src/jobs.c
++++ b/src/jobs.c
+@@ -1385,7 +1385,7 @@ dotail2:
+ 			cmdtxt(np->nclist.pattern);
+ 			cmdputs(") ");
+ 			cmdtxt(np->nclist.body);
+-			cmdputs(";; ");
++			cmdputs(np->type == NCLISTFT ? ";& " : ";; ");
+ 		}
+ 		p = "esac";
+ 		goto dotail2;
+diff --git a/src/mktokens b/src/mktokens
+index dcef676..d5ec795 100644
+--- a/src/mktokens
++++ b/src/mktokens
+@@ -51,6 +51,7 @@ TPIPE	0	"|"
+ TLP	0	"("
+ TRP	1	")"
+ TENDCASE 1	";;"
++TFALLTHRU 1	";&"
+ TENDBQUOTE 1	"`"
+ TREDIR	0	redirection
+ TWORD	0	word
+diff --git a/src/nodetypes b/src/nodetypes
+index ceaf478..dcf9777 100644
+--- a/src/nodetypes
++++ b/src/nodetypes
+@@ -101,6 +101,7 @@ NCASE ncase			# a case statement
+ 	cases	  nodeptr		# the list of cases (NCLIST nodes)
+ 
+ NCLIST nclist			# a case
++NCLISTFT nclist			# a case that falls through
+ 	type	  int
+ 	next	  nodeptr		# the next case in list
+ 	pattern	  nodeptr		# list of patterns for this case
+diff --git a/src/parser.c b/src/parser.c
+index e44b3c3..f55a5b5 100644
+--- a/src/parser.c
++++ b/src/parser.c
+@@ -463,10 +463,11 @@ next_case:
+ 
+ 			checkkwd = CHKNL | CHKKWD;
+ 			if ((t = readtoken()) != TESAC) {
+-				if (t != TENDCASE)
++				if (t == TFALLTHRU)
++					cp->type = NCLISTFT;
++				else if (t != TENDCASE)
+ 					synexpect(TENDCASE);
+-				else
+-					goto next_case;
++				goto next_case;
+ 			}
+ 		}
+ 		*cpp = NULL;
+@@ -834,8 +835,11 @@ xxreadtoken(void)
+ 			pungetc();
+ 			RETURN(TPIPE);
+ 		case ';':
+-			if (pgetc_eatbnl() == ';')
++			c = pgetc_eatbnl();
++			if (c == ';')
+ 				RETURN(TENDCASE);
++			if (c == '&')
++				RETURN(TFALLTHRU);
+ 			pungetc();
+ 			RETURN(TSEMI);
+ 		case '(':
 -- 
-2.56.1
+2.47.3
 
