@@ -1,66 +1,63 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.216.72
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=82.195.75.108
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1796359219;
-	b=DUlQErwYQ2HjG/0DR/DI+w/BpWapEA5qfGgfYXsI4Z2S40N8/PMqvR+EMeBcHB7cazWF
-	 +6RrAwAYGGtTDlWnizIAA5vTVH1QeXpJ3dAU4pq1sbK01kEhhMA4gNX5IgB8VOT9KF6eZ
-	 sxGDutxHlnZuX6UdDSXpBwUkleoTjNBNMPV0hVVqG4Mv2FKhUK82cQ4RdSlenmH3g/aJl
-	 QhGWItjz6MFPbhKjFWzPtgZ8wgWyXka/RBdFAic4Kv59iBp7/LAu5M8f3Mm1/yy1G2Aa3
-	 aj7cQWzuLoZA80NDOOM4mkHPOc+FvBExyKsWlD7OUo53TpWpvf+wQ8q1ndI4p/4vqlw==
+	t=1796747489;
+	b=lk1pqdlPgkQdGPRSbTDS1mq9PInERweAHH9a6HGaa1859duJ/V+KRcrjMf/gtBnuuOlD
+	 8EXdyq1a71vLlfqGVC88bxgYlChXSRsOGAy1LHAyc4RYUn7W5vSCGs63kfzAQkqZOCJY1
+	 3sDl6sKHOUNzDuE6uuy6ejpXk2MSoze9O5qNQr6AqF8UgyXn79EMavYkuWpffW3mHqGUW
+	 Bj1JOui4ppO0j/b23MXErlybxM3ynIvRIFsGNzCHX3Dd9vtA6R7kd41Z6whDfkxiaphBj
+	 +ou7VM1OwYteYRAMeoOJ/uj4ASrfk1W2F02cD6B/IOrJ4dzRtLIkqlOnmsIllmVke9w==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1796359219;
-	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
-	 X-Gm-Message-State:MIME-Version:X-Received:Message-ID:Date:Subject:
-	 From:To:Content-Type;
-	bh=Fbog1nerHW4Yhkql7OfRwFhqzDY1X/ZvBATIjFRlIng=;
-	b=GtdEOP80Y/wvEsXtbgghBFmh3g3i5bI1BuznU6Vz84QtpqxQA0Lm0LAfd7SBxlBn/WPo
-	 p3edG0/dn91iBC7rFWpYRRbAfXvmtbhrUrdprlisyKZlOQBJwa4xDsYHljuM3aUHlt2/X
-	 RF4UocxVvtQqi+B1wDLUCkkRTNWGPdZqVMBrnYw2MZA5axVbwwQqI4oK15rL5xyW83/GF
-	 FUMSMkDFNhhmAtXi0DqAwxo/mMyLBgSvfeYOosy9+dkgS4P5CgYHp3NP+yCHniaOmzW+F
-	 FtTy7Lybgh6BGkM0gAvukrFHNJ5fNQHfyE5fVFhHYMmdh3wGChjSGtLjHZILR/F3oxQ==
+	a=rsa-sha256; c=relaxed/relaxed; t=1796747489;
+	h=DMARC-Filter:DKIM-Signature:Received:Received:X-Gm-Message-State:
+	 X-Received:MIME-Version:From:Date:X-Gmail-Original-Message-ID:
+	 X-Gm-Features:Message-ID:Subject:To:Content-Type:X-Debian-User;
+	bh=+ovZtX9U++GKAByE19axLye+mdANqmiO/+FeMzMKyyA=;
+	b=KK/YJQUmNGPoRaBDzqD20T/BA+lCLnYhrQUkA6Iz43VHeOVO5ZZYkIzpnOMF9VP2Jbnx
+	 rKdPwmDiYgqqWpdC/+DDiFRAnvp9V2Vcj/5/nGzsUx/EJFRMhzSPLKb9jtaCXI7FZVwlW
+	 tsOj+8xxO7b3HZjcy+BVF8s9CwCrCP0r8/qbRfZ7odlVfR/RayoNSgG8ORv0vatJ0Er4C
+	 OfxpcqKnh4fUV5A/o0DKc18NVOPDnBn0hhcqQ8MSqQ/IL2C4Kx9r7cg95X9vS8gY1hFmp
+	 plWBpItWhP/kVIseXGUCdBfqdtFYFJQGvoZE0ZD3oRKG0oV88TsFidRuONvxMvrWmrw==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dmarc=pass header.from=gmail.com;
-	spf=pass smtp.mailfrom=maestro.bounces.google.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=LeBFrKi+;
-	arc=none smtp.remote-ip=209.85.216.72
-Received: from mail-pj1-f72.google.com (mail-pj1-f72.google.com [209.85.216.72])
-	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
-	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
+	dmarc=pass header.from=debian.org;
+	spf=pass smtp.mailfrom=debian.org;
+	dkim=pass header.d=debian.org header.i=@debian.org header.a=rsa-sha256 header.s=smtpauto.stravinsky header.b=hpNfRN5K;
+	arc=none smtp.remote-ip=82.195.75.108
+Received: from stravinsky.debian.org (stravinsky.debian.org [82.195.75.108])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange ECDHE (prime256v1) server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 496B0606A33E
-	for <dash@vger.kernel.org>; Fri,  4 Dec 2026 04:40:19 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 496B0606A33E
-Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=maestro.bounces.google.com
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 3726C606A333
+	for <dash@vger.kernel.org>; Tue,  8 Dec 2026 16:31:27 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 3726C606A333
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=debian.org
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=debian.org
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=LeBFrKi+
-Received: by mail-pj1-f72.google.com with SMTP id 98e67ed59e1d1-3b57ee0749fso443749a91.1
-        for <dash@vger.kernel.org>; Thu, 03 Dec 2026 20:40:19 -0800 (PST)
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1796359218; x=1796964018; darn=vger.kernel.org;
-        h=content-type:to:from:subject:date:message-id:mime-version:from:to
-         :cc:subject:date:message-id:reply-to:content-type;
-        bh=Fbog1nerHW4Yhkql7OfRwFhqzDY1X/ZvBATIjFRlIng=;
-        b=LeBFrKi+4OVtT628++p3TgKc74HOFBxHS2eLqpkAOQZkNDFyOIO7K8CynhHlpV6+J4
-         En7J6OCObnbX8uD2nX9KcZzKlk6S+502csfXrS8fpf5gUiFXlIcWG45bX8B9bi6ugLLl
-         H2B66TRW94M/Ecc+3yP9ad6N0FCG8w72LJuj6jiapMQUWdpVynsq7yHZ9jaFTotfHgCA
-         qOnvJqNMRr54+JG8IM+5fCalC0fom2OZkriDpEJgQHPfzZck1G6mMF3MaRtFjhT+Q8q1
-         hFxYyvl5N1QL37KPqG0jt6IE9CjMvahq1x1wYkhlmIxmxcocnXdq5Rz4B7CRsyC6ZFAV
-         Aezg==
-X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1796359218; x=1796964018;
-        h=content-type:to:from:subject:date:message-id:mime-version
-         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
-         :content-type;
-        bh=Fbog1nerHW4Yhkql7OfRwFhqzDY1X/ZvBATIjFRlIng=;
-        b=aGcKspPAJjA4kcM7PUy6kv4QzofDIs33hSTzaEYrKHCZdrsHMbhv8qITaj5Ngfg9+3
-         WzpKWVbsl9LH1R3+rX+lJLT+tKUUDs5NxiiDzbcktZlWCk9DCEqhDro6o7rXoRiJCYuL
-         s7xQvbrR3/lubMY4WHItWFy8KFmqfM9SpESHIp5SVSu+cnmt9FPMEOYlXklkUWtDi0VX
-         QjhipO4zDX5VXjknKcv4dOP1YXiyhtKiCpEnIAgbuQUri8W11nJso4bcmMElK3C0yWF9
-         zgiv7WAAtddGW7DVZNEW8a+b6A5pyZ5PDoQsGlm4ubM4Q9D3568tcMwwHvU5DRAgDpog
-         PyPw==
-X-Gm-Message-State: APuU4Z/Lj+gu8IB5fBMh8G6E/0qEPdynrjLLK3pU/tu/5c5ouI8PzZph
-	tiZNoEZuHpNpQwff9jJQ4zQiFl6u8qYf+5oiIzT4EaABQ8vK7qPVhIZmgAlifPOQvdjcmzLfbF2
-	paDnwQw==
+	dkim=pass (2048-bit key, unprotected) header.d=debian.org header.i=@debian.org header.a=rsa-sha256 header.s=smtpauto.stravinsky header.b=hpNfRN5K
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed; d=debian.org;
+	s=smtpauto.stravinsky; h=X-Debian-User:Content-Type:To:Subject:Message-ID:
+	Date:From:MIME-Version:Reply-To:Cc:Content-Transfer-Encoding:Content-ID:
+	Content-Description:In-Reply-To:References;
+	bh=+ovZtX9U++GKAByE19axLye+mdANqmiO/+FeMzMKyyA=; b=hpNfRN5KkM++CAQrcVpOHBco3Z
+	weMWpHrchDakPP35CrL88i9/+tHLTR425MjdiaWPoSOSW5r5J56iI9Frz9iEPmHz+c708h5Pz9Gxq
+	z2JrLtxf+l3yfqWRXXs+EsKwma6KrpbCZS0AMbOSEVRDvKfoaZvSkCUsCRbsePubIATXM5a0h6uAz
+	1CmdmYisJKWkS7clPE8cQVd/6nthHE0JqQBeqPWHTkYUzEcyYOa9nCo7YZiJ02qT6IMNKN3OTQyYL
+	HgcOvHWMozthi28VtuENuYSA7QgCOmV5UBWY5VTv0GbiMnoq6cPRtPeeq87g+BPQy9vBomBjqAfFJ
+	B4r/gHJw==;
+Received: from authenticated-user
+	by stravinsky.debian.org with esmtpsa (TLS1.3:ECDHE_X25519__RSA_PSS_RSAE_SHA256__AES_128_GCM:128)
+	(Exim 4.96)
+	(envelope-from <otto@debian.org>)
+	id 1xay67-006JuS-2t
+	for dash@vger.kernel.org;
+	Tue, 08 Dec 2026 16:31:25 +0000
+Received: by mail-ua1-f43.google.com with SMTP id a1e0cc1a2514c-99071945aa7so506927241.3
+        for <dash@vger.kernel.org>; Tue, 08 Dec 2026 08:31:23 -0800 (PST)
+X-Gm-Message-State: AB4q+uEoa6ln2OwL59BHmGRFKaGioUHXs8WT9sco1cqsQhkLeMilUt4M
+	cDXk358L32ua2/4pf389xM0l+V3KbXk8ZU3LQn3VzN5GEX9Ht8tpqpL9G/D4V+vWzazlQEFzRQG
+	dCZYItCLbkln5GoF8iDigS9CKRzVxj2c=
+X-Received: by 2002:a05:6122:80a1:b0:5c7:fbb5:6ea0 with SMTP id
+ 71dfb90a1353d-5f01ce996a8mr12885812e0c.4.1796747481995; Tue, 08 Dec 2026
+ 08:31:21 -0800 (PST)
 X-Mailing-List: dash@vger.kernel.org
 List-Id: <dash.vger.kernel.org>
 List-Post: <mailto:dash@vger.kernel.org>
@@ -70,22 +67,59 @@ List-Unsubscribe: <mailto:dash+unsubscribe@vger.kernel.org>
 List-Owner: <mailto:dash+owner@vger.kernel.org>
 Precedence: list
 MIME-Version: 1.0
-X-Received: by 2002:a17:90b:4d0d:b0:3b5:460d:eb80 with SMTP id
- 98e67ed59e1d1-3b5e0536d9bmr738654a91.5.1796359218522; Thu, 03 Dec 2026
- 20:40:18 -0800 (PST)
-Message-ID: <autogen-java-3ef8d3db-74aa-4cdb-bebf-fd732977fb6f@google.com>
-Date: Fri, 04 Dec 2026 04:40:18 +0000
-Subject: Acceptance of Manuscript
-From: manuscriptpaperspublications@gmail.com
+From: =?UTF-8?B?T3R0byBLZWvDpGzDpGluZW4=?= <otto@debian.org>
+Date: Wed, 9 Dec 2026 00:30:44 +0800
+X-Gmail-Original-Message-ID: <CAOU6tAB8DNa2d_-F6QrJ1hLXxxmcyi67T7NgLOfLu+V1feO3Vw@mail.gmail.com>
+X-Gm-Features: Aa3M54qo2xSFIHaG0VRbAXWTtGAOCd8pJ-LntDyBUfzoixb0cVau-w49nsoXGTY
+Message-ID: <CAOU6tAB8DNa2d_-F6QrJ1hLXxxmcyi67T7NgLOfLu+V1feO3Vw@mail.gmail.com>
+Subject: SMALL build: set -v no longer echoes script input 0.5.13.5+
 To: dash@vger.kernel.org
-Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+Content-Type: text/plain; charset="UTF-8"
+X-Debian-User: otto
 
-Dear Author,
+Hi,
 
-We are pleased to inform you that the
-Journal of Technology has accepted
-your manuscript for publication.
-For further details on the publication process,
-please visit: https://journaloftechnology.org/
-Best regards,
-Editorial Team
+(I do not subscribe to this list so please CC me on replies)
+
+While building libzstd in Ubuntu I noticed a potential regression in
+`set -v` behavior in Dash starting with 0.5.13.5: builds with `SMALL`
+enabled (the default build without libedit), and thus `set -v` enabled
+inside a script no longer echoes subsequent script input to stderr
+
+Source inspection points to commit:
+
+    8a602ac2d4f54d9025115d65af517355cf8416e5
+    input: Fix overeager NUL deletion in SMALL mode
+
+Commit URL:
+https://git.kernel.org/pub/scm/utils/dash/dash.git/commit/?id=8a602ac2d4f54d9025115d65af517355cf8416e5
+
+That commit added this early SMALL-mode path to preadbuffer() in src/input.c:
+
+    if (IS_DEFINED_SMALL) {
+            q += more;
+            more = 0;
+            goto done;
+    }
+
+Verbose input is printed later in preadbuffer() by:
+
+    if (vflag) {
+            out2str(parsefile->nextc);
+            /* ... */
+    }
+
+For a short script, the SMALL path consumes the entire input buffer as
+one unit before set -v is executed. Once vflag becomes true,
+subsequent commands are already in that buffer, so reading them does
+not call preadbuffer() again per line and they are never sent to
+out2str().
+
+The previous line-oriented behavior allowed preadbuffer() to observe
+vflag for input read after set -v executed. A fix needs to restore
+that verbose behavior while preserving the NUL-handling correction
+made by commit 8a602ac.
+
+
+Full bug report with repro at
+https://bugs.launchpad.net/ubuntu/+source/dash/+bug/2191339
