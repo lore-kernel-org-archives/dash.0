@@ -1,86 +1,86 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.221.53
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.221.50
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1798671101;
-	b=0Z5jc2r6T/2VpmPTpCPUfGcQDfBlfD9PiqZtUVadb/BM3uFNiccIkRPm8amc8dAtjSxL
-	 ++R6KD+MqoXFfZTp4vRK79qXCRBq384IHjCPjEVNq2l+YMwBvqikNycIVZbx4l5yXBxqk
-	 ZeUkMHZdyX86VU1GBEjd8kZKxt1rOBor61DB4vjNv5VGcqwakkYW0YdrRS1RlluDEDBIE
-	 bk+W2BtzqsKECDAAHik1Of6tNYU5NiUX/PeXwmJFYHD0xvhOmCjI3kNpbCSZ5ecV7smg9
-	 4dVlqxt/WEie+3RIiyH8f/PKt94a2rlrs+Byt3IGTe24HEGzkUEZbG+4Mk/IHqSCS8A==
+	t=1798671102;
+	b=4iaRFPjglC2vvzEuFvhRmgNi4uAxqi4SBQL/5p1igPBpFmSrKdbizhEoodznyEWRiJBW
+	 SzfL9zRfQRTFdzmT3I9xHrzQYzq8SJeCTFZFmMD7uvhx0EuwHZkiQi29+6HrTNhdKoNUA
+	 mq+JSsRzfsb5HNwtkP2btT4YG5/ClvPhn2ZWPSmJHCslryf+NSZPa9fEHLwk6+QRnVL8d
+	 yWC2TTyjg+olChLMsbapZQN1qs7G3U6bzsd+XEKpv/g5O60r4eVk3mXRzJppocSiHSATj
+	 W830qdw8lxMDwhaBEw5MQuCHSm4FKe7NJp+31T+2sw81E+I50E2C2isEp1hPjYE7lUw==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1798671101;
+	a=rsa-sha256; c=relaxed/relaxed; t=1798671102;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:Message-ID:From:To:
 	 Date:MIME-Version:Content-Type:Content-Transfer-Encoding:Subject;
-	bh=5h7UEXbazSIk4A25pKOZK9R6tkuPHYYuhjBarY6bxw0=;
-	b=tY7vLk3NxbDya5UYnXrVUwQ4ElNwPpJIr3a+4S9hk5Q0taY9EmaD/RIAoTyYWoU+arKe
-	 TIoBan6vw/izLr0jRpeoJrm4onzNRL5yJ+e2kagTsUPvY3ZwoS76PB5fgZi+4VxMFzG0R
-	 LoFpEKYMVsWQifQ7unSidkj2yE2KIkd1oqqd3pOagboIR0q9sWSn5Krm/6cOlQZ8opgN/
-	 SA8qDdW9tkv2aMcTtGtQtmVCy3LX/3BVgMVV42TB6XmfieKqb1hK5Rzz24wWxs0n1+m0j
-	 qhGn6y+NcDQZz/IV94Ezd/EPttff3XXrGNNnBz61sxsSZHKRZYV95Z0x6VysF6eE9tA==
+	bh=4ClNBD9I6pDytg73Ud+wILj1YJj1RGzeKkS8oKdqdQ8=;
+	b=aBmFk3RqPj1hU3xRuTrIFo/66JtHMB2vG+1LI1XzFxXYifPM9Ray13SJQbNK+UF1EeoJ
+	 SGfh4SP3f9y2TewyoF9YjnbLAIQmgTSfsPgYDksrwx3oxPSE6lGu8HgxE/sDG5RejHPOd
+	 kENTaCVyUFgawava5RbfqaRzdaOSxkxylggdAY6hWfeTy+OE86301s0h1X72IiRiULtgO
+	 TFHYu32F5ths8OW6E70AhFDWpfG4MsYdYnMDOJkn4YU+dEN+x0YlaLK+bzRfcEC95AXSZ
+	 3P9yGfcOUSfHkSXUNhnIJcG5fcZt9UmjgMEV9GY5Yx36sUFStZSqLjpYf7YVm7jzWxQ==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=ja9nGBAz;
-	arc=none smtp.remote-ip=209.85.221.53
-Received: from mail-wr1-f53.google.com (mail-wr1-f53.google.com [209.85.221.53])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=hKOOCliz;
+	arc=none smtp.remote-ip=209.85.221.50
+Received: from mail-wr1-f50.google.com (mail-wr1-f50.google.com [209.85.221.50])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 505C7606A684
-	for <dash@vger.kernel.org>; Wed, 30 Dec 2026 22:51:41 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 505C7606A684
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 72151606A683
+	for <dash@vger.kernel.org>; Wed, 30 Dec 2026 22:51:42 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 72151606A683
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=ja9nGBAz
-Received: by mail-wr1-f53.google.com with SMTP id ffacd0b85a97d-4f154008758so3841226f8f.0
-        for <dash@vger.kernel.org>; Wed, 30 Dec 2026 14:51:41 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=hKOOCliz
+Received: by mail-wr1-f50.google.com with SMTP id ffacd0b85a97d-4f16819c856so2596207f8f.1
+        for <dash@vger.kernel.org>; Wed, 30 Dec 2026 14:51:42 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1798671100; x=1799275900; darn=vger.kernel.org;
+        d=gmail.com; s=20260707; t=1798671101; x=1799275901; darn=vger.kernel.org;
         h=subject:content-transfer-encoding:content-type:mime-version:date:to
          :from:message-id:from:to:cc:subject:date:message-id:reply-to
          :content-type;
-        bh=5h7UEXbazSIk4A25pKOZK9R6tkuPHYYuhjBarY6bxw0=;
-        b=ja9nGBAzwGANx4yKhxGW5PGDKPUOi1MbqP0bC0fhAxnTl2tsR/99B5hyw0yAG32cmv
-         GUOE85sqlP4n52fb4+YxKowra2r8GuhmHnzUwYgc/a8QcWXMV+FIpN4zAH2wiWSD+gdF
-         BXn8jsBhxQX+Rqrjdr9DMnGIwNiYEQ2DqnBm+SkRfLWZlcmEB+P6Y5GndPUJPaz/49nK
-         0MtZ1Tl266iPKwD1gRZIh9SFzTaanmrmeyg+Na6hEvR5wWZb1uOMh+k+aXI7sQoVdSKk
-         MOLLNUlW1TLDVigU701pydSCyDhTs7D9Wmic9fVBryA6+Cq9l0/m8WTzBo7GVeVViyO0
-         ITCA==
+        bh=4ClNBD9I6pDytg73Ud+wILj1YJj1RGzeKkS8oKdqdQ8=;
+        b=hKOOClizRiUXwPEE7SXgo49V5WK5tDeVn2OBgNy8f4/6Ozr9DRF0MCa/JipzGn5ytG
+         5buoLZlJKSooLpI+htRCGNhG2IkNvEP8Fhib3BQKQ+EFTOgB/AsuYx/znRuufQkUvdLu
+         cq2a+5gTy4J0sEXg06hL6c6FeKgx7yoOblicAIvciIimM8KGDliNKTHQj6t7LGLFC9G9
+         SotPqahZmpkEtHFpwmGviJIoYaKe29kCv4GEmmlsd1obGgkcMmxkp9KBILtoxyf2RHm/
+         +dhKhxSKMX/ZrFfRl7SWmEOwB1f8p4VZMJ9VwOdDOXYacRnwt8opzaq1PNSVDcAoBHjm
+         va/Q==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1798671100; x=1799275900;
+        d=1e100.net; s=20260707; t=1798671101; x=1799275901;
         h=subject:content-transfer-encoding:content-type:mime-version:date:to
          :from:message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=5h7UEXbazSIk4A25pKOZK9R6tkuPHYYuhjBarY6bxw0=;
-        b=tTZ2e8PGzTLu0buox9lgPEQb+kuPiY5RqrQMGqKaRy8plpVq+Xb6+B850IvjyGLcID
-         JT/hHNxcO8XO4eSxRdZrdKp2pSPqp47NOw5xoZOxK1UcZ7LVYRHvL6kYiB5BkdSAyBRl
-         bUpyIgas2DRST9jmV5NltHIJz/exjGUaNA6sXQprrOK77pDgPwlTAgsZ8MwiqOlegOVO
-         Ex3Kr0uINy+5f+Mrenhp4VXcXBCUlmhozhkvMcJuodvsF6MKbeKteUMnmIda8s/Xf26P
-         IQ5MY13GW0Q1JAgbp9OvWH+pj1bQppmv/LHTkhtNE3TVnkycylx3BcbMlqCTHFcPcFD4
-         hlMA==
-X-Gm-Message-State: AB4q+uFwSOf3UZXCkodtILVT6ph/AdGZCGkY/TN6yRb72IJ7lkfMqpOs
-	NCIvOeli7nKliPO5yhUYFkQcTItYUVgvolwVxB5i/dWJDRICS1Rqn25wSvV6QQ==
-X-Gm-Gg: AZFdTZfVYRAdRITb3vdV0jfx2BXztkB59dhFnfwAdp06CbZw6sUqI10YXvy8wwqjMwX
-	/B6zAyDlyL1iFpTUuiP+/KxPn8Hs5zGSVikRprDVv9qfoWdk9A6OVuTuieZrKrtL3YaiGdfd18g
-	CqZ+aYIvF3TpkwxAKPz7Zdao4+6mztwKqLseUcNF2j7SIYBRWrb+o2NPH+tIyk0RNKxLIUaHbWB
-	a9m3O4pPi9JsPibksxTNBim99EvSMMUwTVu+do/ckF/AHA5MNgKFW0fq9I14NjCSdsEiQuNUoZ8
-	OHkFnrmFTfEQDe/rRkkmOvX3NoJhQIR4FG2v0TbfoZatFAwhOuakvOwQuiqunxZGQ4SLRU6/PN2
-	bZITT3v1XAFwGv/qGyiRSraTDZEOmbDfx+HUsckwJsF+0wFrnwNCp712KN0JohoSXtC0Aqcr/GF
-	eJBAD4p4h/PhDtbbh9SDuSMlx55m/0LT+hdCLp5JTI/s/4d9Jp7dBdYKTGtNjprgwmDHp2VS7IU
-	63jPaojDPMrfsw5YxL16ZnjvNDhuy1tvg8n7nOnRbcarQicRA+tcDBFhwkA+VzIHLzev/0iyic/
-	KjfsrGk7qJu/HZtXX0/C4ChUcJCDVXQZrUV1O+gxByNLxJII
-X-Received: by 2002:a05:6000:144b:b0:4f1:53b3:7130 with SMTP id ffacd0b85a97d-4f153b373a8mr31410639f8f.41.1798671099709;
-        Wed, 30 Dec 2026 14:51:39 -0800 (PST)
+        bh=4ClNBD9I6pDytg73Ud+wILj1YJj1RGzeKkS8oKdqdQ8=;
+        b=NZ2PwG2hY7GqTFFObLzCdrIzWYtoYen3Bk7KBgOYPk8vBOLgHHvja7rW3FatNfgsvU
+         a31zzwlRhzTRfRwP6JqReh4nEHgaZA+OwWSG7F1bNtPuwtg3Y//fQ9QmleYC5WLoPjOv
+         csmWw4EI74kjOwhnZfb4dvDvtDwiA8XP2Snbw5d/vO3EZJycDkQXrHyOVZrBFeIzReSJ
+         edgo1qpTwFlP8VAiqmsNyYxhBIJ47iiwMTiGvowJA8yAeWVqaISv8F7g/fEu3P6T9soZ
+         YDcSEamk/iw/Wo+7SX+UuVR6yloTEixsPAs5LnRR+Jr6sbkE/K1A0nu/E317J3C2al4N
+         4ijA==
+X-Gm-Message-State: AB4q+uFEuCJPwQ4z0ghnFhqKqr/G8tAv8pJyzCcSzfJhD2TVEIKAuZsm
+	miHZyHNXRRbPXIB1v4FeQXT7yIscZbWx84gNp5++n6Zk22cg3OIEsMTuYdwXLg==
+X-Gm-Gg: AZFdTZf4ppOPG/3hiC1M7zwkEQHb1wSJPQhg2aFSpDI8L53j1N0QgDMRX9Vzl7NyC0/
+	CjB6H1qF/alb8Z/hkNXRQ+Bh9MsmUJup9+xYRKNSGbIEK6wxugy1PQYddrEsN/vdOfWFzYDjXbJ
+	rExHcEcQNOnuk0d4WF/uq0R+Suo/fBl70p0BeaczUi2jJyNdiyQngoVLaZJnEL2ZVPrQMBviCHd
+	2ssspSGUGy6NMhv7pCPPLiCxhvfiL1iZzAiqz2FTYYYUcK8XyuSIpU34ha4sVzsmCwM0GcCP5Jx
+	nLTBjmnxNVtrZbrFicrRa+NepYL1P+KewDAOmUrBVthkOd85Bwm3ufDAOj4VX8V5sPojQt2arYE
+	iYbNTiadwHCerSaiVxjqnSE8CJ7MfE+N/NnMOgoGneqpzFn6JRJY8xbLmTxQn4fPk23SBybVkrP
+	Ct1R/+6OH+NoPo84JAiSpPeagb86pEQIAYXu6o4WpL/GLuf7edEQd9a3WEZsoFm898qhrV2zWzP
+	woY2SevZy6eYN+Sl9rlqBG5Eqx4X0AJ9eDVqXcc8FTkqStm9sP61AU6BDXBuMwKAFYoWYe38bgD
+	ZSEXRyCInVt40vBwQU3IqQ/vEV4FXcO+ShAcxZWme9Y5BGj3
+X-Received: by 2002:a05:6000:1789:b0:4f1:377f:70a0 with SMTP id ffacd0b85a97d-4f1377f71f4mr46892860f8f.30.1798671100848;
+        Wed, 30 Dec 2026 14:51:40 -0800 (PST)
 Received: from letter ([2a02:2f09:3912:2d00:dec6:f0fc:757:72ea])
-        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4f13ea99db3sm50937794f8f.45.2026.12.30.14.51.37
+        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4ef44748f1dsm69164519f8f.21.2026.12.30.14.51.40
         for <dash@vger.kernel.org>
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Wed, 30 Dec 2026 14:51:38 -0800 (PST)
-Message-ID: <6b358afa.7f9da93e.46336.1e99@mx.google.com>
+        Wed, 30 Dec 2026 14:51:40 -0800 (PST)
+Message-ID: <6b358afc.f68d7444.bd5c6.6b31@mx.google.com>
 From: Rio <caffeinelobby@gmail.com>
 To: dash@vger.kernel.org
-Date: Thu, 31 Dec 2026 00:51:37 +0200
+Date: Thu, 31 Dec 2026 00:51:39 +0200
 X-Mailing-List: dash@vger.kernel.org
 List-Id: <dash.vger.kernel.org>
 List-Post: <mailto:dash@vger.kernel.org>
@@ -92,69 +92,29 @@ Precedence: list
 MIME-Version: 1.0
 Content-Type: text/plain; charset=utf-8
 Content-Transfer-Encoding: 8bit
-Subject: [PATCH] expand: Treat blanks after "$@" as IFS white space
+Subject: [PATCH] builtin: Fix double negation in test
 
-	set -- x; a='a  b'
-	printf '<%s>' "$@"$a
+	test ! ! -f /etc/passwd
 
-prints <xa><><b>, where bash and ksh print <xa><b>: two blanks in a row
-are one separator.
+is false. With three or four arguments, testcmd() removes each leading
+"!" and sets res to 0, so the second "!" changes nothing. Toggle it.
 
-ifsbreakup() passes afternul on to ifsbreakup_slow() for every character
-that follows a "$@", so none of them is taken for white space. Only the
-first one is special: if the last parameter is empty, a blank there ends
-its field, and must not be skipped as one at the start of a word is.
-
-Fixes: c0674f487c7a ("expand: Support multi-byte characters during field splitting")
 Assisted-by: Claude:claude-opus-5-6
 Signed-off-by: Rio <caffeinelobby@gmail.com>
 ---
- src/expand.c | 20 +++++++++-----------
- 1 file changed, 9 insertions(+), 11 deletions(-)
+ src/bltin/test.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 
-diff --git a/src/expand.c b/src/expand.c
-index 7ebb841..60fbf5e 100644
---- a/src/expand.c
-+++ b/src/expand.c
-@@ -1206,7 +1206,7 @@ out:
- }
- 
- static char *ifsbreakup_slow(struct ifs_state *ifst, struct arglist *arglist,
--			     int nulonly, char *p)
-+			     int nulonly, int afternul, char *p)
- {
- 	struct strlist *sp;
- 	unsigned ifschar;
-@@ -1266,15 +1266,12 @@ static char *ifsbreakup_slow(struct ifs_state *ifst, struct arglist *arglist,
- 		if (isdefifs)
- 			return p;
- 	} else if (isifs) {
--		int ifsspc = ifst->ifsspc;
-+		if (!nulonly)
-+			ifst->ifsspc = isdefifs;
- 
--		if (!nulonly) {
--			ifsspc = isdefifs;
--			ifst->ifsspc = ifsspc;
--		}
--
--		/* Ignore IFS whitespace at start */
--		if (q == ifst->start && ifsspc) {
-+		/* Ignore IFS whitespace at start, unless "$@" ended there:
-+		 * then its last field is empty, and this ends it */
-+		if (q == ifst->start && ifst->ifsspc && !afternul) {
- 			ifst->start = p;
- 			goto out_zero_ifsspc;
+diff --git a/src/bltin/test.c b/src/bltin/test.c
+index ac479bd..07d35b7 100644
+--- a/src/bltin/test.c
++++ b/src/bltin/test.c
+@@ -216,7 +216,7 @@ recheck:
+ 			argv++;
+ 			argc--;
+ 		} else if (!strcmp(argv[0], "!")) {
+-			res = 0;
++			res ^= 1;
+ 			goto recheck;
  		}
-@@ -1365,8 +1362,9 @@ ifsbreakup(char *string, int maxargs, struct arglist *arglist)
- 				if (p >= string + ifsp->endoff)
- 					break;
- 
--				p = ifsbreakup_slow(&ifst, arglist,
--						    afternul | nulonly, p);
-+				p = ifsbreakup_slow(&ifst, arglist, nulonly,
-+						    afternul, p);
-+				afternul = 0;
- 			}
- 		} while ((ifsp = ifsp->next) != NULL);
- 		if (nulonly)
+ 	}
