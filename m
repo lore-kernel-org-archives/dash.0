@@ -1,86 +1,86 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.51
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.221.53
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1798671099;
-	b=VH7TMzGjYY4Jvf97WpAPSFb5fIM3n+2JOC3tzaI+KGbB5rbpeCoXx9iFtnSqdjnPSI/A
-	 fiIAFURLMW2NPNaaUQuWz4lp+u1Mr9z+jiX0Zg6sbDcohkrR/BGC7eN9qzFucSCgFs5UK
-	 0nJFwqJ+59QtxEYStAnnsRzVzJ85Jw67OOXJLE+S/kfWZHphBcNjS6EXvhbJSCciEsLAL
-	 TR8A/CSa2cQIaGtiD0XoJaKTnXkRX6cmGQzLPD8TF+X9I2mpn7uy9h3XQ+bC9pxs3R1Zk
-	 FxrWhxBi7+l+HhhL0rBfk327fJ/Wv2F2hsWxtK+EzFuq4Ot48IKUKtLWPmn/mYhMPIg==
+	t=1798671101;
+	b=0Z5jc2r6T/2VpmPTpCPUfGcQDfBlfD9PiqZtUVadb/BM3uFNiccIkRPm8amc8dAtjSxL
+	 ++R6KD+MqoXFfZTp4vRK79qXCRBq384IHjCPjEVNq2l+YMwBvqikNycIVZbx4l5yXBxqk
+	 ZeUkMHZdyX86VU1GBEjd8kZKxt1rOBor61DB4vjNv5VGcqwakkYW0YdrRS1RlluDEDBIE
+	 bk+W2BtzqsKECDAAHik1Of6tNYU5NiUX/PeXwmJFYHD0xvhOmCjI3kNpbCSZ5ecV7smg9
+	 4dVlqxt/WEie+3RIiyH8f/PKt94a2rlrs+Byt3IGTe24HEGzkUEZbG+4Mk/IHqSCS8A==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1798671099;
+	a=rsa-sha256; c=relaxed/relaxed; t=1798671101;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:Message-ID:From:To:
 	 Date:MIME-Version:Content-Type:Content-Transfer-Encoding:Subject;
-	bh=VmxuZXH+bFN4JUTO4mnFEXRGG1hTK0cpDV9sJsd5078=;
-	b=uD6YBJhvQy3QuOQJdpyWHJEa/FIhbIaf6eMU6A2PSDw8K+Wd+jdVLF00Yfb6Ccx9MRv2
-	 q9qnGfwB8Chd4yExP0Mte3GH/U9cxj/h1soJOmd97VeaEcaeUaFi77+lMNaoS1Smlu18/
-	 hQ4Z7RgJ13vzmQVo1j6B/TAUrAiV/7A0Y3FCJecM5LAY1mpJa6m1+eL0eqCSeJ9GR34MV
-	 O9YTlD5LJ8IDJT715SxNUNEuFPnN4Zpn4+8IuKm61U9KWVIa4SV9Dqpy4ig2JLmIvXpAL
-	 kDcs3rgDeMq4vjvLShoo4pLkLX71QRnvoCfs8vKmdOjFllBJwcOI0XGhpGvicqaeRxA==
+	bh=5h7UEXbazSIk4A25pKOZK9R6tkuPHYYuhjBarY6bxw0=;
+	b=tY7vLk3NxbDya5UYnXrVUwQ4ElNwPpJIr3a+4S9hk5Q0taY9EmaD/RIAoTyYWoU+arKe
+	 TIoBan6vw/izLr0jRpeoJrm4onzNRL5yJ+e2kagTsUPvY3ZwoS76PB5fgZi+4VxMFzG0R
+	 LoFpEKYMVsWQifQ7unSidkj2yE2KIkd1oqqd3pOagboIR0q9sWSn5Krm/6cOlQZ8opgN/
+	 SA8qDdW9tkv2aMcTtGtQtmVCy3LX/3BVgMVV42TB6XmfieKqb1hK5Rzz24wWxs0n1+m0j
+	 qhGn6y+NcDQZz/IV94Ezd/EPttff3XXrGNNnBz61sxsSZHKRZYV95Z0x6VysF6eE9tA==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b="ZR/vuy5q";
-	arc=none smtp.remote-ip=209.85.128.51
-Received: from mail-wm1-f51.google.com (mail-wm1-f51.google.com [209.85.128.51])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=ja9nGBAz;
+	arc=none smtp.remote-ip=209.85.221.53
+Received: from mail-wr1-f53.google.com (mail-wr1-f53.google.com [209.85.221.53])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 141E1606A31F
-	for <dash@vger.kernel.org>; Wed, 30 Dec 2026 22:51:38 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 141E1606A31F
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 505C7606A684
+	for <dash@vger.kernel.org>; Wed, 30 Dec 2026 22:51:41 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 505C7606A684
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=ZR/vuy5q
-Received: by mail-wm1-f51.google.com with SMTP id 5b1f17b1804b1-4bd92ae9808so54177525e9.0
-        for <dash@vger.kernel.org>; Wed, 30 Dec 2026 14:51:38 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=ja9nGBAz
+Received: by mail-wr1-f53.google.com with SMTP id ffacd0b85a97d-4f154008758so3841226f8f.0
+        for <dash@vger.kernel.org>; Wed, 30 Dec 2026 14:51:41 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1798671097; x=1799275897; darn=vger.kernel.org;
+        d=gmail.com; s=20260707; t=1798671100; x=1799275900; darn=vger.kernel.org;
         h=subject:content-transfer-encoding:content-type:mime-version:date:to
          :from:message-id:from:to:cc:subject:date:message-id:reply-to
          :content-type;
-        bh=VmxuZXH+bFN4JUTO4mnFEXRGG1hTK0cpDV9sJsd5078=;
-        b=ZR/vuy5qIglkLAzy4tX3i7gZD1c7v7do3mvTIojeIgKgpqq3A50mSsJvmwcQtYuqlA
-         E2BZESt+2Lg3E5ypE3i8oOQUzcijmlOqgMrVhXwP39s0P2SuTWNbOYJO9NCyKboQvbMv
-         hrOxb1zXt6vZD+DfVsi6EChrU/ub1pZaB5VoID0eKCwlpyoYmHqSjk4bNFhPjCQI2HWx
-         8Iy5kEUbKTSUgWL17htfEr4mbPvUy2fRJoczJuaZf4xu1Ue0SmczmqoCobxdhYwasH0j
-         coespaWMmn43kzZTM0oAmSnLy+wClMZB73IDnrg7DsXZM1NbknZFo0Hgz4Z4q9CMcP20
-         zuTw==
+        bh=5h7UEXbazSIk4A25pKOZK9R6tkuPHYYuhjBarY6bxw0=;
+        b=ja9nGBAzwGANx4yKhxGW5PGDKPUOi1MbqP0bC0fhAxnTl2tsR/99B5hyw0yAG32cmv
+         GUOE85sqlP4n52fb4+YxKowra2r8GuhmHnzUwYgc/a8QcWXMV+FIpN4zAH2wiWSD+gdF
+         BXn8jsBhxQX+Rqrjdr9DMnGIwNiYEQ2DqnBm+SkRfLWZlcmEB+P6Y5GndPUJPaz/49nK
+         0MtZ1Tl266iPKwD1gRZIh9SFzTaanmrmeyg+Na6hEvR5wWZb1uOMh+k+aXI7sQoVdSKk
+         MOLLNUlW1TLDVigU701pydSCyDhTs7D9Wmic9fVBryA6+Cq9l0/m8WTzBo7GVeVViyO0
+         ITCA==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1798671097; x=1799275897;
+        d=1e100.net; s=20260707; t=1798671100; x=1799275900;
         h=subject:content-transfer-encoding:content-type:mime-version:date:to
          :from:message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=VmxuZXH+bFN4JUTO4mnFEXRGG1hTK0cpDV9sJsd5078=;
-        b=zRtdoRryvPwRuPOXzqpAF+Kf95YelA7D8eUc1Q8IzZhy4O/8ntz8SN5RPUd576UORu
-         0efztY6eoBNWh5GunZC6d2tcGBkvX8w8ZL9T7BADRGFOHodh3+hCKLFgDGBCEl9BnAyH
-         N7xKQjuoCl8g208aREv1X+VJA7b1fubUFHh+TWLLhI7YTbWF3D0KKGtCftAlVM6dNaRG
-         hMENUxfAxLTs2y9zJoknTRpRiye+fSCiPM+sP5oy1fNcINEQbIaGVA3f0rX4zfvmDVhR
-         3+YOr70yk1Rn8BEM4P+m9u6N/vcF4GO5c/1ACUMIQ7EGtZczB38lXUst3gjW92N7l2LC
-         DWXQ==
-X-Gm-Message-State: AB4q+uF2PfPikJoxBMI3LN0QNcqAsEuEQ2/Pe4DJ3YPu+j0XPGyRh3EB
-	VfZqeIHj0jLQG2vBzfVSTC1PPUeDfKN32uQS9q6kUPzYfdgaeHNVYUruLs572Q==
-X-Gm-Gg: AZFdTZdTJJ9LNatCEtxNehelMqEMzFpX6YrmbiRPCHPCVsdVMF4P00XxIZZDEwotBNu
-	QtzSbJ0UwTPpMs61O0VSlwkGY0OnwD1w/2WZLqdlMzpo4FA/wk3O52h3J/pzvQAGo1O3Tul7vCU
-	+czftpZTM2N8qry0T9r7b52CiDmp+EZ983xxT9XGJc8oR4LG6Ap9047fO/7hEgFZTLDeejlMPPV
-	FnpvaJ4sh4fuWG22PPoPgWKYGS6Iy0n1NXU8uCG5vv64MBTlIzroXlboW0cLbifYGoNInLexTci
-	t7JOqcXSuDZpTAIzw7oUZtD79/4eiAI21QJWxkky2utUukY8MqliWNjzZ+5QvEhRqPOElhebngb
-	EuDNOdiquHTv1RhSneg5uVhOtCOdbwr4iydIxio34VIVAcFq7A0GhyI14WSZy8cms3COEu0MWl1
-	Sg6JhkVcsW4O6aTk5ItUEFwOd/ZX56ntRcGW/QEH+b2Nme2zotaPySEGDINqdP7ct7ma0VKO8HX
-	oiP1sLP3lPIGKbMSt9QMO3au+oZozoNDEV9slbjUEHdUMTBE/Uewz5KFIPFuqQcDYUnJ4fEaYWp
-	dEgbmxbJdr/2D3OdJ/tFp7m3GLlcDUVmZS98jg99cB/eYoyfQw==
-X-Received: by 2002:a05:600c:800e:b0:4bc:3ac9:31f1 with SMTP id 5b1f17b1804b1-4bdcf8ecfb2mr375091615e9.33.1798671097227;
-        Wed, 30 Dec 2026 14:51:37 -0800 (PST)
+        bh=5h7UEXbazSIk4A25pKOZK9R6tkuPHYYuhjBarY6bxw0=;
+        b=tTZ2e8PGzTLu0buox9lgPEQb+kuPiY5RqrQMGqKaRy8plpVq+Xb6+B850IvjyGLcID
+         JT/hHNxcO8XO4eSxRdZrdKp2pSPqp47NOw5xoZOxK1UcZ7LVYRHvL6kYiB5BkdSAyBRl
+         bUpyIgas2DRST9jmV5NltHIJz/exjGUaNA6sXQprrOK77pDgPwlTAgsZ8MwiqOlegOVO
+         Ex3Kr0uINy+5f+Mrenhp4VXcXBCUlmhozhkvMcJuodvsF6MKbeKteUMnmIda8s/Xf26P
+         IQ5MY13GW0Q1JAgbp9OvWH+pj1bQppmv/LHTkhtNE3TVnkycylx3BcbMlqCTHFcPcFD4
+         hlMA==
+X-Gm-Message-State: AB4q+uFwSOf3UZXCkodtILVT6ph/AdGZCGkY/TN6yRb72IJ7lkfMqpOs
+	NCIvOeli7nKliPO5yhUYFkQcTItYUVgvolwVxB5i/dWJDRICS1Rqn25wSvV6QQ==
+X-Gm-Gg: AZFdTZfVYRAdRITb3vdV0jfx2BXztkB59dhFnfwAdp06CbZw6sUqI10YXvy8wwqjMwX
+	/B6zAyDlyL1iFpTUuiP+/KxPn8Hs5zGSVikRprDVv9qfoWdk9A6OVuTuieZrKrtL3YaiGdfd18g
+	CqZ+aYIvF3TpkwxAKPz7Zdao4+6mztwKqLseUcNF2j7SIYBRWrb+o2NPH+tIyk0RNKxLIUaHbWB
+	a9m3O4pPi9JsPibksxTNBim99EvSMMUwTVu+do/ckF/AHA5MNgKFW0fq9I14NjCSdsEiQuNUoZ8
+	OHkFnrmFTfEQDe/rRkkmOvX3NoJhQIR4FG2v0TbfoZatFAwhOuakvOwQuiqunxZGQ4SLRU6/PN2
+	bZITT3v1XAFwGv/qGyiRSraTDZEOmbDfx+HUsckwJsF+0wFrnwNCp712KN0JohoSXtC0Aqcr/GF
+	eJBAD4p4h/PhDtbbh9SDuSMlx55m/0LT+hdCLp5JTI/s/4d9Jp7dBdYKTGtNjprgwmDHp2VS7IU
+	63jPaojDPMrfsw5YxL16ZnjvNDhuy1tvg8n7nOnRbcarQicRA+tcDBFhwkA+VzIHLzev/0iyic/
+	KjfsrGk7qJu/HZtXX0/C4ChUcJCDVXQZrUV1O+gxByNLxJII
+X-Received: by 2002:a05:6000:144b:b0:4f1:53b3:7130 with SMTP id ffacd0b85a97d-4f153b373a8mr31410639f8f.41.1798671099709;
+        Wed, 30 Dec 2026 14:51:39 -0800 (PST)
 Received: from letter ([2a02:2f09:3912:2d00:dec6:f0fc:757:72ea])
-        by smtp.gmail.com with ESMTPSA id 5b1f17b1804b1-4bdb5d3a5f4sm850865825e9.15.2026.12.30.14.51.36
+        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4f13ea99db3sm50937794f8f.45.2026.12.30.14.51.37
         for <dash@vger.kernel.org>
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Wed, 30 Dec 2026 14:51:36 -0800 (PST)
-Message-ID: <6b358af8.3ca5d3b5.146084.0670@mx.google.com>
+        Wed, 30 Dec 2026 14:51:38 -0800 (PST)
+Message-ID: <6b358afa.7f9da93e.46336.1e99@mx.google.com>
 From: Rio <caffeinelobby@gmail.com>
 To: dash@vger.kernel.org
-Date: Thu, 31 Dec 2026 00:51:36 +0200
+Date: Thu, 31 Dec 2026 00:51:37 +0200
 X-Mailing-List: dash@vger.kernel.org
 List-Id: <dash.vger.kernel.org>
 List-Post: <mailto:dash@vger.kernel.org>
@@ -92,43 +92,69 @@ Precedence: list
 MIME-Version: 1.0
 Content-Type: text/plain; charset=utf-8
 Content-Transfer-Encoding: 8bit
-Subject: [PATCH] input: Fix an endless loop in flush_tee
+Subject: [PATCH] expand: Treat blanks after "$@" as IFS white space
 
-For a pipe on stdin, dash copies what is in it with tee(2), and
-flush_tee() later reads as many bytes as were used. If another process
-has read them by then, read(2) returns 0, pending stays as it is, and
-the loop never ends:
+	set -- x; a='a  b'
+	printf '<%s>' "$@"$a
 
-	printf 'a\nb\n' | dash -c 'exec 3<&0
-		cat <&3 >/dev/null &
-		read x
-		i=0; while test $i -lt 60000; do i=$((i+1)); done
-		read y; read z; echo end'
+prints <xa><><b>, where bash and ksh print <xa><b>: two blanks in a row
+are one separator.
 
-dash uses all of the CPU here, where bash and ksh print "end". (The loop
-only gives cat the time to empty the pipe. With a sleep in its place
-nothing goes wrong, as dash flushes before it forks.)
+ifsbreakup() passes afternul on to ifsbreakup_slow() for every character
+that follows a "$@", so none of them is taken for white space. Only the
+first one is special: if the last parameter is empty, a blank there ends
+its field, and must not be skipped as one at the start of a word is.
 
-Stop at the end of the file, and at any error but EINTR.
-
-Fixes: 44b15ea09a9e ("input: Use tee(2) for stdin pipe")
+Fixes: c0674f487c7a ("expand: Support multi-byte characters during field splitting")
 Assisted-by: Claude:claude-opus-5-6
 Signed-off-by: Rio <caffeinelobby@gmail.com>
 ---
- src/input.c | 3 +++
- 1 file changed, 3 insertions(+)
+ src/expand.c | 20 +++++++++-----------
+ 1 file changed, 9 insertions(+), 11 deletions(-)
 
-diff --git a/src/input.c b/src/input.c
-index 7efbd5d..a299852 100644
---- a/src/input.c
-+++ b/src/input.c
-@@ -163,6 +163,9 @@ static void flush_tee(void *buf, int nr, int pending)
- 		err = read(0, buf, nr > pending ? pending : nr);
- 		if (err > 0)
- 			pending -= err;
-+		/* another reader of the pipe has had them */
-+		else if (!err || errno != EINTR)
-+			break;
- 	}
+diff --git a/src/expand.c b/src/expand.c
+index 7ebb841..60fbf5e 100644
+--- a/src/expand.c
++++ b/src/expand.c
+@@ -1206,7 +1206,7 @@ out:
  }
  
+ static char *ifsbreakup_slow(struct ifs_state *ifst, struct arglist *arglist,
+-			     int nulonly, char *p)
++			     int nulonly, int afternul, char *p)
+ {
+ 	struct strlist *sp;
+ 	unsigned ifschar;
+@@ -1266,15 +1266,12 @@ static char *ifsbreakup_slow(struct ifs_state *ifst, struct arglist *arglist,
+ 		if (isdefifs)
+ 			return p;
+ 	} else if (isifs) {
+-		int ifsspc = ifst->ifsspc;
++		if (!nulonly)
++			ifst->ifsspc = isdefifs;
+ 
+-		if (!nulonly) {
+-			ifsspc = isdefifs;
+-			ifst->ifsspc = ifsspc;
+-		}
+-
+-		/* Ignore IFS whitespace at start */
+-		if (q == ifst->start && ifsspc) {
++		/* Ignore IFS whitespace at start, unless "$@" ended there:
++		 * then its last field is empty, and this ends it */
++		if (q == ifst->start && ifst->ifsspc && !afternul) {
+ 			ifst->start = p;
+ 			goto out_zero_ifsspc;
+ 		}
+@@ -1365,8 +1362,9 @@ ifsbreakup(char *string, int maxargs, struct arglist *arglist)
+ 				if (p >= string + ifsp->endoff)
+ 					break;
+ 
+-				p = ifsbreakup_slow(&ifst, arglist,
+-						    afternul | nulonly, p);
++				p = ifsbreakup_slow(&ifst, arglist, nulonly,
++						    afternul, p);
++				afternul = 0;
+ 			}
+ 		} while ((ifsp = ifsp->next) != NULL);
+ 		if (nulonly)
